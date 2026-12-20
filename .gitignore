@@ -1,0 +1,18 @@
+# 环境/缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+
+# 大模型权重与原始数据（公开版不含）
+weights/
+*.pt
+data/raw/*
+!data/raw/test0*.jpg
+data/annotations/*
+!data/annotations/test0*.mat
+
+# 编辑临时文件
+~$*
+*.swp
